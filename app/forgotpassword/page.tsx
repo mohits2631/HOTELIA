@@ -1,0 +1,2 @@
+import Header from '@/components/Header';import AuthForm from '@/components/AuthForm';import {Suspense} from 'react';
+export default function Forgot(){return <><Header/><main className="container"><div className="authwrap"><span className="eyebrow">Account recovery</span><h1>Reset password</h1><p className="muted">We’ll email you a secure reset link.</p><Suspense><AuthForm mode="forgot"/></Suspense></div></main></>}

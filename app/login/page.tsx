@@ -1,0 +1,2 @@
+import Header from '@/components/Header';import AuthForm from '@/components/AuthForm';import {Suspense} from 'react';
+export default function Login(){return <><Header/><main className="container"><div className="authwrap"><span className="eyebrow">Welcome back</span><h1>Sign in</h1><p className="muted">Manage your stay and reservations.</p><Suspense><AuthForm mode="login"/></Suspense></div></main></>}

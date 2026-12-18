@@ -1,0 +1,2 @@
+import Header from '@/components/Header';import AuthForm from '@/components/AuthForm';import {Suspense} from 'react';
+export default function Register(){return <><Header/><main className="container"><div className="authwrap"><span className="eyebrow">Join HOTELIA</span><h1>Create your account</h1><p className="muted">Your account helps you keep all your stays in one place.</p><Suspense><AuthForm mode="register"/></Suspense><p className="muted" style={{fontSize:12,marginTop:16}}>All public registrations are customer accounts.</p></div></main></>}

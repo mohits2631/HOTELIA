@@ -1,0 +1,1 @@
+'use client'; import { createClient } from '@/lib/supabase/browser'; export default function SignOut(){return <button className="btn ghost" onClick={async()=>{await createClient().auth.signOut();location.assign('/')}}>Sign out</button>}

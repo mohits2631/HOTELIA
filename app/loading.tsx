@@ -1,0 +1,1 @@
+export default function Loading(){return <main className="container" aria-label="Loading HOTELIA"><div className="skeleton wide"/><div className="skeleton title"/><div className="grid3">{[1,2,3].map(x=><div className="skeleton card" key={x}/>)}</div></main>}
